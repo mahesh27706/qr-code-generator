@@ -18,18 +18,3 @@ size, generate a QR code, and download it as a PNG.
 
 Open `index.html` in a web browser. The QR code library is loaded from
 cdnjs.cloudflare.com, so an internet connection is needed.
-
-## Push to GitHub
-
-Create an empty repository on GitHub, then run these commands from the project
-folder. Replace the GitHub username and repository name with your own:
-
-```bash
-git remote add origin https://github.com/<YOUR-USERNAME>/<YOUR-REPOSITORY>.git
-git add README.md index.html .gitignore
-git commit -m "Add QR code generator"
-git branch -M main
-git push -u origin main
-```
-
-The `.vercel` folder is excluded from Git and should not be committed.
